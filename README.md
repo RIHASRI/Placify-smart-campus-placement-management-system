@@ -1,10 +1,10 @@
-# 🎓 Placify — Campus Placement Management System
+# Placify — Campus Placement Management System
 
 > Full-stack MERN app for managing college campus recruitment with Student, Recruiter, and Admin roles.
 
 ---
 
-## 🚀 Quick Start
+## Quick Start
 
 ### Prerequisites
 - Node.js v18+
@@ -13,7 +13,7 @@
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 placify/
@@ -74,7 +74,7 @@ npm run dev             # starts on http://localhost:5173
 
 ---
 
-## 🧪 Test Accounts
+## Test Accounts
 
 | Role | Email | Password |
 |------|-------|----------|
@@ -86,7 +86,7 @@ npm run dev             # starts on http://localhost:5173
 
 ---
 
-## 🔌 API Endpoints
+## API Endpoints
 
 ### Auth
 | Method | Endpoint | Description |
@@ -149,7 +149,7 @@ npm run dev             # starts on http://localhost:5173
 
 ---
 
-## 🌐 MongoDB Collections
+## MongoDB Collections
 
 | Collection | Description |
 |------------|-------------|
@@ -162,7 +162,7 @@ npm run dev             # starts on http://localhost:5173
 
 ---
 
-## 🚀 Deployment
+## Deployment
 
 ### Frontend → Vercel
 
@@ -192,7 +192,7 @@ npm run build
 
 ---
 
-## ✨ Features Summary
+## Features Summary
 
 ### Student Module
 - Register/Login with JWT auth
