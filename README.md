@@ -34,7 +34,7 @@ placify/
 
 ---
 
-## ⚙️ Setup Instructions
+##  Setup Instructions
 
 ### Step 1: Backend
 
